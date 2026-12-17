@@ -1,7 +1,7 @@
 # Copyright (c) 2021 Red Hat, Inc.
 # Copyright Contributors to the Open Cluster Management project
 
-FROM quay.io/openshift/origin-cli:5.1 AS oc-cli
+FROM quay.io/openshift/origin-cli:5.2 AS oc-cli
 
 FROM registry.access.redhat.com/ubi9/go-toolset:latest AS hypershift-cli
 
